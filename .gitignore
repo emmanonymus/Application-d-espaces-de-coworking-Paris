@@ -1,0 +1,15 @@
+# Fichiers generés par l'application
+espace_coworking.xlsx
+carte_coworking_paris.html
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+requests
+pandas
+pyquery
+geopy
+folium
+streamlit-folium
+streamlit
+openpyxl
+lxml
